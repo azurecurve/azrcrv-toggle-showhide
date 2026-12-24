@@ -35,6 +35,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-toggle-showhide/releases/tag/v2.0.1)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.0](https://github.com/azurecurve/azrcrv-toggle-showhide/releases/tag/v2.0.0)
 
 * Rebuilt to match the current azurecurve plugin architecture (namespaced code, settings split across includes files, tabbed admin UI, admin-post save handler).
